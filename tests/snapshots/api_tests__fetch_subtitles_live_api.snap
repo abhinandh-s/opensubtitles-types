@@ -4,10 +4,132 @@ expression: subtitles
 ---
 {
   "total_pages": 2,
-  "total_count": 67,
+  "total_count": 69,
   "per_page": 50,
   "page": 1,
   "data": [
+    {
+      "id": "12198739",
+      "type": "subtitle",
+      "attributes": {
+        "subtitle_id": "12198739",
+        "language": "en",
+        "download_count": "REDACTED",
+        "new_download_count": "REDACTED",
+        "hearing_impaired": false,
+        "hd": false,
+        "fps": 23.976,
+        "votes": 0,
+        "ratings": 0.0,
+        "from_trusted": false,
+        "foreign_parts_only": false,
+        "upload_date": "2026-11-28T03:39:29Z",
+        "ai_translated": false,
+        "nb_cd": 1,
+        "slug": "14215084-probe62566",
+        "machine_translated": false,
+        "release": "probe62566",
+        "comments": "",
+        "legacy_subtitle_id": 14215084,
+        "legacy_uploader_id": 960908,
+        "uploader": {
+          "uploader_id": 1,
+          "name": "os_admin",
+          "rank": "SuperAdministrator"
+        },
+        "feature_details": {
+          "feature_id": 646193,
+          "feature_type": "Movie",
+          "year": 1999,
+          "title": "The Matrix",
+          "movie_name": "1999 - The Matrix",
+          "imdb_id": 133093,
+          "tmdb_id": 603,
+          "season_number": null,
+          "episode_number": null,
+          "parent_imdb_id": null,
+          "parent_title": null,
+          "parent_tmdb_id": null,
+          "parent_feature_id": null
+        },
+        "url": "https://www.opensubtitles.com/en/subtitles/14215084-probe62566",
+        "related_links": [
+          {
+            "label": "All subtitles for the matrix",
+            "url": "https://www.opensubtitles.com/en/movies/14215084-probe62566",
+            "img_url": "REDACTED"
+          }
+        ],
+        "files": [
+          {
+            "file_id": 13073111,
+            "cd_number": 1,
+            "file_name": "xhq62566k7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "12198626",
+      "type": "subtitle",
+      "attributes": {
+        "subtitle_id": "12198626",
+        "language": "en",
+        "download_count": "REDACTED",
+        "new_download_count": "REDACTED",
+        "hearing_impaired": false,
+        "hd": false,
+        "fps": 23.976,
+        "votes": 0,
+        "ratings": 0.0,
+        "from_trusted": false,
+        "foreign_parts_only": false,
+        "upload_date": "2026-11-28T03:38:22Z",
+        "ai_translated": false,
+        "nb_cd": 1,
+        "slug": "probe62566",
+        "machine_translated": false,
+        "release": "probe62566",
+        "comments": "",
+        "legacy_subtitle_id": 14215083,
+        "legacy_uploader_id": 960908,
+        "uploader": {
+          "uploader_id": 1,
+          "name": "os_admin",
+          "rank": "SuperAdministrator"
+        },
+        "feature_details": {
+          "feature_id": 646193,
+          "feature_type": "Movie",
+          "year": 1999,
+          "title": "The Matrix",
+          "movie_name": "1999 - The Matrix",
+          "imdb_id": 133093,
+          "tmdb_id": 603,
+          "season_number": null,
+          "episode_number": null,
+          "parent_imdb_id": null,
+          "parent_title": null,
+          "parent_tmdb_id": null,
+          "parent_feature_id": null
+        },
+        "url": "https://www.opensubtitles.com/en/subtitles/probe62566",
+        "related_links": [
+          {
+            "label": "All subtitles for the matrix",
+            "url": "https://www.opensubtitles.com/en/movies/probe62566",
+            "img_url": "REDACTED"
+          }
+        ],
+        "files": [
+          {
+            "file_id": 13073023,
+            "cd_number": 1,
+            "file_name": "xhprobe62566"
+          }
+        ]
+      }
+    },
     {
       "id": "11738851",
       "type": "subtitle",
@@ -2942,128 +3064,6 @@ expression: subtitles
             "file_id": 4477776,
             "cd_number": 1,
             "file_name": "The.Matrix.1999.Subtitles.YIFY"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4375845",
-      "type": "subtitle",
-      "attributes": {
-        "subtitle_id": "4375845",
-        "language": "en",
-        "download_count": "REDACTED",
-        "new_download_count": "REDACTED",
-        "hearing_impaired": false,
-        "hd": true,
-        "fps": 23.976,
-        "votes": 0,
-        "ratings": 0.0,
-        "from_trusted": false,
-        "foreign_parts_only": false,
-        "upload_date": "2011-05-25T12:12:11Z",
-        "ai_translated": false,
-        "nb_cd": 1,
-        "slug": "the-matrix-1999-brrip-xvidhd-720p-npw",
-        "machine_translated": false,
-        "release": "The.Matrix.1999.BRRip.XvidHD.720p-NPW",
-        "comments": "",
-        "legacy_subtitle_id": 4183580,
-        "legacy_uploader_id": 0,
-        "uploader": {
-          "uploader_id": 3282,
-          "name": "os-auto",
-          "rank": "Application Developers"
-        },
-        "feature_details": {
-          "feature_id": 646193,
-          "feature_type": "Movie",
-          "year": 1999,
-          "title": "The Matrix",
-          "movie_name": "1999 - The Matrix",
-          "imdb_id": 133093,
-          "tmdb_id": 603,
-          "season_number": null,
-          "episode_number": null,
-          "parent_imdb_id": null,
-          "parent_title": null,
-          "parent_tmdb_id": null,
-          "parent_feature_id": null
-        },
-        "url": "https://www.opensubtitles.com/en/subtitles/the-matrix-1999-brrip-xvidhd-720p-npw",
-        "related_links": [
-          {
-            "label": "All subtitles for the matrix",
-            "url": "https://www.opensubtitles.com/en/movies/the-matrix-1999-brrip-xvidhd-720p-npw",
-            "img_url": "REDACTED"
-          }
-        ],
-        "files": [
-          {
-            "file_id": 4476230,
-            "cd_number": 1,
-            "file_name": "The.Matrix.1999.BRRip.XvidHD.720p-NPW"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4375824",
-      "type": "subtitle",
-      "attributes": {
-        "subtitle_id": "4375824",
-        "language": "en",
-        "download_count": "REDACTED",
-        "new_download_count": "REDACTED",
-        "hearing_impaired": false,
-        "hd": false,
-        "fps": 25.0,
-        "votes": 0,
-        "ratings": 0.0,
-        "from_trusted": false,
-        "foreign_parts_only": false,
-        "upload_date": "2011-05-25T12:11:01Z",
-        "ai_translated": false,
-        "nb_cd": 1,
-        "slug": "4183579-the-matrix-1999-umc-dvdrip-xvid-unseen",
-        "machine_translated": false,
-        "release": "The.Matrix.1999.UMC.DVDRip.XviD-UnSeeN",
-        "comments": "",
-        "legacy_subtitle_id": 4183579,
-        "legacy_uploader_id": 0,
-        "uploader": {
-          "uploader_id": 3282,
-          "name": "os-auto",
-          "rank": "Application Developers"
-        },
-        "feature_details": {
-          "feature_id": 646193,
-          "feature_type": "Movie",
-          "year": 1999,
-          "title": "The Matrix",
-          "movie_name": "1999 - The Matrix",
-          "imdb_id": 133093,
-          "tmdb_id": 603,
-          "season_number": null,
-          "episode_number": null,
-          "parent_imdb_id": null,
-          "parent_title": null,
-          "parent_tmdb_id": null,
-          "parent_feature_id": null
-        },
-        "url": "https://www.opensubtitles.com/en/subtitles/4183579-the-matrix-1999-umc-dvdrip-xvid-unseen",
-        "related_links": [
-          {
-            "label": "All subtitles for the matrix",
-            "url": "https://www.opensubtitles.com/en/movies/4183579-the-matrix-1999-umc-dvdrip-xvid-unseen",
-            "img_url": "REDACTED"
-          }
-        ],
-        "files": [
-          {
-            "file_id": 4476205,
-            "cd_number": 1,
-            "file_name": "The.Matrix.1999.UMC.DVDRip.XviD-UnSeeN"
           }
         ]
       }
