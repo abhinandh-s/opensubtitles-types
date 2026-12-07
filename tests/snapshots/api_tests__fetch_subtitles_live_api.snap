@@ -735,7 +735,7 @@ expression: subtitles
           {
             "file_id": 6801661,
             "cd_number": 1,
-            "file_name": "4K UHD"
+            "file_name": "Matrix_ The (1999) - 4K HDR.English SDH"
           }
         ]
       }
@@ -1543,7 +1543,7 @@ expression: subtitles
         "new_download_count": "REDACTED",
         "hearing_impaired": true,
         "hd": true,
-        "fps": 0.0,
+        "fps": 23.976,
         "votes": 1,
         "ratings": 7.0,
         "from_trusted": false,
